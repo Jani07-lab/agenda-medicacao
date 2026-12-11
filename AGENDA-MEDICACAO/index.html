@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda de medicação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Agenda de medicação</h1>
+    <p>Horários e doses em um só lugar, com o próximo horário em destaque e cada dose marcada quando for dada.</p>
+  </header>
+
+  <main>
+    <section class="summary">
+      <div class="next">
+        <span>Próxima dose</span>
+        <strong id="next-time">--:--</strong>
+        <small id="next-name">Nenhuma pendente</small>
+      </div>
+      <div class="progress">
+        <span id="progress-text">0 de 0 doses dadas</span>
+        <div class="bar"><div id="progress-bar"></div></div>
+      </div>
+    </section>
+
+    <form id="form" class="form">
+      <input id="name" required placeholder="Medicamento" aria-label="Medicamento">
+      <input id="dose" placeholder="Dose (ex.: 500 mg)" aria-label="Dose">
+      <input id="time" type="time" required value="08:00" aria-label="Horário">
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <input id="search" type="search" placeholder="Buscar medicamento…" aria-label="Buscar">
+
+    <ul id="list" class="list"></ul>
+
+    <div class="actions">
+      <button id="new-day" class="ghost">Novo dia (desmarcar todas)</button>
+      <button id="reset" class="ghost">Restaurar exemplo</button>
+    </div>
+    <p class="note">Projeto de estudo. Não substitui a orientação de profissionais de saúde.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
